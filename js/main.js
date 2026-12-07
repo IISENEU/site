@@ -127,6 +127,13 @@ const EVENTS = [
     location: "IV 022",
     description: "An open conversation about the industrial engineering program.",
   },
+  {
+    date: "2026-12-07",
+    title: "Finals & Co-op Chill",
+    time: "6:00 – 7:00 pm",
+    location: "IV 022",
+    description: "Upperclassmen share co-op and resume tips and strategies for tough IE finals. No formal presentation: come to hang out, and feel free to come and go.",
+  },
 ];
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
